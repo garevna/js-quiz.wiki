@@ -4,5 +4,6 @@
 * [`Event Emitter`](EventEmitter)
 * [`Модуль http`](http)
 * [`Модуль express`](express)
+    * [<img src="https://cdn.glitch.com/2bdfb3f8-05ef-4035-a06e-2043962a3a13%2Flogo-day.svg" height="20"/> `Routing`](https://glitch.com/edit/#!/garevna-03)
 * [`Модуль socket.io`](socket.io)
-    * [<img src="https://discourse-cdn-sjc1.com/business6/uploads/glitch/original/2X/5/5e5484c878cd7efc4b6c7eb64b20b249cd4d0677.png" height="22"/> `Пример`](https://glitch.com/edit/#!/garevna-02)
+    * [<img src="https://cdn.glitch.com/2bdfb3f8-05ef-4035-a06e-2043962a3a13%2Flogo-day.svg" height="20"/> `Пример`](https://glitch.com/edit/#!/garevna-02)
