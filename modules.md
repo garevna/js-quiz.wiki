@@ -27,13 +27,13 @@ const fs = require ( 'fs' )
 Для создания модуля используется либо **`exports`**
 
 ```javascript
-exports.uppercase = str => str.toUpperCase()
+exports.say = message => console.log( message )
 ```
 
 либо **`module.exports`**
 
 ```javascript
-module.exports.uppercase = str => str.toUpperCase()
+module.exports.say = message => console.log( message )
 ```
 
 В **`CommonJS`** модули загружаются синхронно и обрабатываются в том порядке, в котором их находит движок JS
